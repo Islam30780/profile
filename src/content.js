@@ -11,7 +11,7 @@ export const projects = [
   {
     label: '02 – SCHOOL PORTAL', type: 'EDUCATION', tone: 'blue',
     title: 'School Website', preview: 'Academic Content Hub',
-    address: 'portal.kadoorie-education.local',
+    address: 'SchoolPortal.local',
     features: ['Curriculum Navigator', 'Department Schedules', 'Mobile First'],
     highlights: ['Grid Layout', 'MUI Theming', 'Accessible Nav'],
     description: 'An educational website focused on organized curriculum discovery, responsive student and faculty interfaces, usability, and modern component-driven front-end development.',
